@@ -1,0 +1,45 @@
+[*]
+[*] GTKWave Analyzer Save File
+[*]
+[dumpfile] "fft.vcd"
+[savefile] "fft.gtkw"
+[timestart] 0
+[size] 1400 800
+[pos] -1 -1
+*-22.000000 30000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] fft_tb.
+@20000
+-=== INPUTS (Real) ===
+@840180
+fft_tb.inp_r0
+fft_tb.inp_r1
+fft_tb.inp_r2
+fft_tb.inp_r3
+fft_tb.inp_r4
+fft_tb.inp_r5
+fft_tb.inp_r6
+fft_tb.inp_r7
+@20000
+-=== OUTPUTS (Real Part) ===
+@840180
+fft_tb.out_r0
+fft_tb.out_r1
+fft_tb.out_r2
+fft_tb.out_r3
+fft_tb.out_r4
+fft_tb.out_r5
+fft_tb.out_r6
+fft_tb.out_r7
+@20000
+-=== OUTPUTS (Imag Part) ===
+@840180
+fft_tb.out_i0
+fft_tb.out_i1
+fft_tb.out_i2
+fft_tb.out_i3
+fft_tb.out_i4
+fft_tb.out_i5
+fft_tb.out_i6
+fft_tb.out_i7
+[pattern_trace] 1
+[pattern_trace] 0
